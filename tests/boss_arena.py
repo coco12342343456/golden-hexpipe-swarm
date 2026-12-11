@@ -1,4 +1,4 @@
-"""Boss Arena: Antigravity Boss vs Golden Commander + 6 Anonymous Lanes (5-Phase Gauntlet)."""
+"""Boss Arena: Chaos Boss vs Golden Commander + 6 Anonymous Lanes (5-Phase Gauntlet)."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ def main() -> None:
     squad_score = 0
 
     print("============================================================")
-    print("  BOSS ARENA: ANTIGRAVITY BOSS (HP 100) vs GOLDEN 6-COUNCIL ")
+    print("  BOSS ARENA: CHAOS BOSS (HP 100) vs GOLDEN 6-COUNCIL ")
     print("============================================================")
 
     # PHASE 1: Fast Flank (Normal Threat -> 1v1 Relay)
