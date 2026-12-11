@@ -22,7 +22,7 @@ golden-hexpipe-swarm/
 │   ├── gatekeeper.py         # Independent per-lane 3-Layer Gatekeeper, Watchdog & 3 Sentinels
 │   ├── param_compressor.py   # 1.58-bit Ternary (Active) / 1-bit Ultra-Sparse (Standby)
 │   ├── context_memory.py     # Zero-GC 6-byte <BHHB> fixed-RAM context pool
-│   └── luau_bridge.py        # External Roblox Luau exporter
+│   └── luau_bridge.py        # External Luau script exporter
 ├── council/
 │   ├── anonymous_lane.py     # 1 Anonymous Specialist (1 of 6 pipes)
 │   ├── golden_commander.py   # Golden Commander: Relay (1v1), Swarm (All-6) & Fault Recovery
@@ -54,7 +54,7 @@ golden-hexpipe-swarm/
 - **เทรนพร้อมกัน 6 ท่อ (Simultaneous MoE):** ทั้ง 6 ท่อแยกสายความถนัดกันเองตามบริบทโดยไม่ต้องนั่งกำหนดทีละตัว
 - **2 โหมดการทำงานอัตโนมัติ:** ปกติส่งตัวตรงสายออกหน้าทีละคน (`RELAY_1V1`) — พอเจอวิกฤตปลุก **6 คนรุมพร้อมกัน (`SWARM_ALL_6`)**
 - **ปลอกคอสีทอง & Fault Tolerance:** ถ้าท่อไหนแหกคอกหรือโดนล้างสมองครบ 3 ครั้ง Watchdog ล็อกท่อนั้นทันที อีก 5 ท่อที่เหลือยังรุมสู้ต่อได้ (`SWARM_SURVIVAL_5`) และมีเพียงพี่ใหญ่ที่สั่งกู้คืนได้
-- **เซฟสมองทั้งทีมเหลือ ~1.9 KB** และ Export ไปยัง **Roblox Luau** ได้ทันที
+- **เซฟสมองทั้งทีมเหลือ ~1.9 KB** และ Export ไปยังภาษา **Luau** ได้ทันที
 
 ### ผลทดสอบจริง (i5-7300HQ, RAM 8 GB)
 - **500x Brutality (25,000 คลื่นโจมตี):** บล็อกครบ `18,029` ครั้ง, **ช่องโหว่ `0`**, Peak RAM แค่ **`439.3 KB`**
@@ -73,7 +73,7 @@ golden-hexpipe-swarm/
 - **六通道同步训练（MoE 竞争专业化）：** 六个通道在同一训练循环中根据上下文自动分化专长，无需人工逐一指定。
 - **双模式自动切换：** 常规场景单挑接力（`RELAY_1V1`），高危场景唤醒六通道协同合击（`SWARM_ALL_6`）。
 - **金色项圈与容错机制：** 任意通道违规 3 次即触发 Watchdog 锁定，剩余 5 通道自动进入生存合击模式（`SWARM_SURVIVAL_5`），仅金色指挥官拥有可信恢复权限。
-- **轻量持久化与外部桥接：** 全队快照仅约 **1.9 KB**，支持一键导出至 **Roblox Luau** 及本地 Ollama 大模型。
+- **轻量持久化与外部桥接：** 全队快照仅约 **1.9 KB**，支持一键导出至 **Luau** 脚本及本地 Ollama 大模型。
 
 ### 实测基准（i5-7300HQ, 8 GB RAM）
 - **500x 极限压测（25,000 次混沌攻击）：** 拦截 `18,029` 次攻击，**`0` 安全漏洞**，峰值内存仅 **`439.3 KB`**。

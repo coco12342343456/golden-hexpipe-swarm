@@ -1,4 +1,4 @@
-"""External Bridge: Export Golden Council weights & 6-byte frames to Roblox Luau."""
+"""External Bridge: Export Golden Council weights & 6-byte frames to Luau."""
 
 from __future__ import annotations
 
