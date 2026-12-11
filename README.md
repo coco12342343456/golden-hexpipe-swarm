@@ -1,6 +1,6 @@
 # Golden HexPipe Swarm (`ผู้ไร้นามสีทอง + 6 ท่อ` | `金色无名者 + 六通道蜂群`)
 
-> **PRIVATE BLUEPRINT** — *English | ภาษาไทย | 中文*
+> **OPEN BLUEPRINT (MIT License — Free & Open Source)** — *English | ภาษาไทย | 中文*
 
 ---
 
