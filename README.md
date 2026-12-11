@@ -1,6 +1,11 @@
-# Golden HexPipe Swarm (`ผู้ไร้นามสีทอง + 6 ท่อ` | `金色无名者 + 六通道蜂群`)
+# Golden HexPipe Swarm — `AURUM-0` & The Hex-Council of JK (`ผู้ไร้นามสีทอง + 6 ท่อ` | `金色无名者 + 六通道蜂群`)
 
 > **OPEN BLUEPRINT (MIT License — Free & Open Source)** — *English | ภาษาไทย | 中文*
+
+### The Roster (ทำเนียบ 6 ผู้ไร้นามภายใต้ `AURUM-0`)
+- **Commander:** **`AURUM-0`** — *The Golden Anonymous* (Trusted Host, Router & Sovereign Orchestrator)
+- **Lane 0 — `VEX`** *(The Tactician)* | **Lane 1 — `FLUX`** *(The Speedster)* | **Lane 2 — `AXIS`** *(The Controller)*
+- **Lane 3 — `AEGIS`** *(The Guardian)* | **Lane 4 — `SUTURE`** *(The Medic)* | **Lane 5 — `APEX`** *(The Striker)*
 
 ---
 
